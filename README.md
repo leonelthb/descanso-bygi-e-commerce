@@ -295,7 +295,7 @@ El frontend usa `VITE_API_URL`, definido en `frontend/.env.example` para desarro
 | Backend | [API del catálogo en Render](https://descanso-by-gi-api.onrender.com/api/catalogo/producto) · [Swagger UI](https://descanso-by-gi-api.onrender.com/swagger-ui/index.html) · [OpenAPI JSON](https://descanso-by-gi-api.onrender.com/v3/api-docs) |
 | Base de datos | [Proyecto PostgreSQL en Supabase](https://supabase.com/dashboard/project/mzebhsttmuyqzvhmqfcx) (requiere acceso al proyecto) |
 
-Se verificó que la tienda abre públicamente y que la API del catálogo responde con HTTP 200 desde el dominio de Netlify. El catálogo incluye tres productos ficticios con precios ilustrativos. El inventario comercial queda pendiente de validación por el equipo.
+Se verificó que la tienda abre públicamente y que la API del catálogo responde con HTTP 200 desde el dominio de Netlify. El catálogo publicado incluye productos con precios y stock ilustrativos. El inventario comercial queda pendiente de validación por el equipo.
 
 Los resultados de la prueba en producción, la suite automatizada y la restauración están en [Verificación de la entrega](./docs/verificacion-entrega.md).
 
@@ -358,7 +358,8 @@ $env:CORS_ALLOWED_ORIGINS="http://localhost:5173"
 - [x] Autenticación (login/registro) + carrito
 - [x] Checkout + panel administrativo
 - [x] Integración, pruebas automatizadas y documentación
-- [ ] Pruebas manuales de los flujos en el navegador
+- [x] Prueba manual del flujo de cliente en el navegador (registro, inicio de sesión, carrito, checkout e historial)
+- [ ] Prueba manual del panel de administración y del enlace de WhatsApp en el navegador. El pago y la cancelación ya se verificaron por API.
 - [x] Despliegue en la nube
 - [x] Carga del catálogo de demostración en producción
 - [x] Restauración del dump en una base PostgreSQL vacía
@@ -370,9 +371,10 @@ $env:CORS_ALLOWED_ORIGINS="http://localhost:5173"
 
 | Nombre |
 |---|
-| Cain Cabrera Bertolazzi |
 | Leonel Jesús Allabay |
 | Alex Nahuel Austin |
+
+El [repositorio de entrega](https://github.com/leonelthb/descanso-bygi-e-commerce) es un fork del [repositorio original](https://github.com/Cain-Cabrera/descanso-bygi-e-commerce) y conserva el historial de contribuciones.
 
 **Tutor:** Sofia Raia.
 **Materia:** Trabajo Final Integrador  
