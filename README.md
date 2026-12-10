@@ -121,7 +121,7 @@ Los diagramas permiten visualizar la estructura de la base de datos y el diseño
 - Testing en ambiente de producción
 
 **6. Video explicativo** 
-- Video demostrando el proyecto 
+- [Video explicativo del proyecto](https://youtu.be/45MKJyuEbig) 
 
 ---
 
@@ -366,7 +366,7 @@ $env:CORS_ALLOWED_ORIGINS="http://localhost:5173"
 - [x] Despliegue en la nube
 - [x] Carga del catálogo de demostración en producción
 - [x] Restauración del dump en una base PostgreSQL vacía
-- [ ] Video explicativo
+- [x] [Video explicativo](https://youtu.be/45MKJyuEbig)
 
 ---
 
