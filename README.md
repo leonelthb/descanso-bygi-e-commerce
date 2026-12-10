@@ -35,7 +35,7 @@
 
 ## 📖 Sobre el proyecto
 
-**Descanso by Gi** es una colchonería real que opera hoy únicamente a través de redes sociales y WhatsApp, sin un canal digital propio. Esto limita su alcance: no hay catálogo disponible las 24 horas, no hay forma de comparar productos sin contacto directo, no hay indexación en buscadores y no se recopilan datos sobre el comportamiento de compra.
+Antes de la tienda web, Descanso by Gi mostraba sus colchones en el catálogo de WhatsApp Business y coordinaba disponibilidad, pedidos y pagos por chat. El proyecto centraliza el catálogo, el stock y los pedidos, y mantiene WhatsApp como canal para acordar el pago. El equipo no pudo obtener capturas del catálogo anterior.
 
 Este proyecto construye una plataforma web que resuelve esos problemas, permitiendo a los clientes explorar el catálogo, registrarse, armar pedidos y ver historial de compras, y a la administración gestionar productos, stock y pedidos desde un panel propio.
 
@@ -299,6 +299,8 @@ Se verificó que la tienda abre públicamente y que la API del catálogo respond
 
 Los resultados de la prueba en producción, la suite automatizada y la restauración están en [Verificación de la entrega](./docs/verificacion-entrega.md).
 
+El 10 de diciembre de 2026 se verificó que Netlify y Render desplegaron correctamente desde la rama `main` del [fork de entrega](https://github.com/leonelthb/descanso-bygi-e-commerce), en el commit `00fb03d`. Después se archivó el [repositorio intermedio TFI-descanso-bygi-e-commerce-](https://github.com/leonelthb/TFI-descanso-bygi-e-commerce-), que quedó en modo de solo lectura. La base de producción siguió en el mismo proyecto de Supabase.
+
 #### Configuración del despliegue
 
 1. **Supabase.** Desde **Connect**, obtené los datos de **Session pooler**. En Render, configurá `DB_URL` con el formato `jdbc:postgresql://<host-del-pooler>:5432/<base>?sslmode=require`, y completá `DB_USERNAME` y `DB_PASSWORD` con las credenciales de PostgreSQL.
@@ -359,7 +361,8 @@ $env:CORS_ALLOWED_ORIGINS="http://localhost:5173"
 - [x] Checkout + panel administrativo
 - [x] Integración, pruebas automatizadas y documentación
 - [x] Prueba manual del flujo de cliente en el navegador (registro, inicio de sesión, carrito, checkout e historial)
-- [x] Prueba manual del panel de administración y del enlace de WhatsApp en el navegador. El pago y la cancelación ya se verificaron por API.
+- [x] Acceso al panel de administración y consulta de pedidos en el navegador.
+- [ ] Verificación documentada del flujo completo de administración en el navegador, incluida la apertura del enlace de WhatsApp. El pago y la cancelación se verificaron por API.
 - [x] Despliegue en la nube
 - [x] Carga del catálogo de demostración en producción
 - [x] Restauración del dump en una base PostgreSQL vacía

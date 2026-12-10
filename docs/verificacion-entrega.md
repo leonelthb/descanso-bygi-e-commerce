@@ -6,7 +6,12 @@
 
 - **Backend local.** Pasaron 15 pruebas con Java 21 y PostgreSQL 18. La suite cubre el celular requerido en el pedido, el rechazo de cancelación de un pedido pagado y la restricción 403 al marcar un pago como cliente. Los dos casos nuevos verifican el formato de celular en alta, perfil y administración, contraseñas cortas, el límite de BCrypt en bytes y el alta con contraseña de más de diez caracteres.
 - **Frontend local.** Compiló con TypeScript y Vite. Se verificaron ocho casos de normalización, incluidos el número local, el formato guardado y la entrada con prefijo y separadores.
-- **Producción.** Render desplegó `941d4ae` y OpenAPI incluye `PATCH /api/pedidos/{id}/pagado`. Con datos temporales, la API confirmó registro, login y carrito. El pedido sin celular y la actualización con celular inválido devolvieron 400. Con celular válido, el pedido se creó y el cliente recibió 403 al intentar marcar el pago. El administrador marcó el pago con HTTP 200 y el pedido pagado rechazó la cancelación con 400. Un segundo pedido se canceló con 204, recuperó el stock y rechazó la marcación de pago con 400. El token del administrador temporal devolvió 401 después de darlo de baja. Se retiraron los datos temporales y la almohada volvió a 12 unidades. Después se hizo el recorrido completo desde la interfaz del navegador, incluido el panel de administración y la apertura y comprobación del enlace de WhatsApp.
+- **Producción.** Render desplegó `941d4ae` y OpenAPI incluye `PATCH /api/pedidos/{id}/pagado`. Con datos temporales, la API confirmó registro, login y carrito. El pedido sin celular y la actualización con celular inválido devolvieron 400. Con celular válido, el pedido se creó y el cliente recibió 403 al intentar marcar el pago. El administrador marcó el pago con HTTP 200 y el pedido pagado rechazó la cancelación con 400. Un segundo pedido se canceló con 204, recuperó el stock y rechazó la marcación de pago con 400. El token del administrador temporal devolvió 401 después de darlo de baja. Se retiraron los datos temporales y la almohada volvió a 12 unidades.
+
+## Pruebas en el navegador
+
+- **Cliente, 4 de diciembre de 2026.** Se verificaron el registro, el inicio de sesión, los cambios de cantidad en el carrito, el rechazo de un celular inválido en el checkout, la confirmación y la aparición de los pedidos en el historial. Se retiraron los datos temporales y el stock volvió a su valor inicial.
+- **Administración, diciembre de 2026.** Las capturas muestran el acceso a Gestión de pedidos, un pedido pagado y otro cancelado. Los cambios de estado y la reposición de stock se verificaron por API. Queda pendiente documentar el cambio de estado desde el panel y la apertura del enlace de WhatsApp con el mensaje preparado.
 
 ## Registro histórico del 24 de noviembre de 2026
 
@@ -25,7 +30,7 @@ Verificamos en el navegador que la página de catálogo muestra tres productos f
 | Lista administrativa de pedidos | Cliente 403 y administrador 200. |
 | Cancelación administrativa | HTTP 204. El stock volvió de 11 a 12. |
 
-La API devolvió el origen autorizado de Netlify en los pedidos HTTP de prueba. En esa fecha quedaba pendiente recorrer los formularios y el panel completo desde la interfaz del navegador, además de validar el inventario comercial. El recorrido desde la interfaz se completó después (ver la actualización al inicio de este documento).
+La API devolvió el origen autorizado de Netlify en los pedidos HTTP de prueba. En esa fecha quedaba pendiente recorrer los formularios y el panel completo desde la interfaz del navegador, además de validar el inventario comercial.
 
 ## Pruebas automatizadas
 
