@@ -56,6 +56,9 @@ Toda la documentación técnica del proyecto se encuentra centralizada en la car
 
 ### 📄 Documentos
 
+- [Informe final (PDF)](./docs/Informe%20TFI%20Descanso%20By%20Gi.pdf)  
+  Informe técnico del Trabajo Final Integrador.
+
 - [Requisitos](./docs/requisitos.md)  
   Requisitos funcionales y no funcionales del sistema.
 
