@@ -384,8 +384,10 @@ $env:CORS_ALLOWED_ORIGINS="http://localhost:5173"
 
 El [repositorio de entrega](https://github.com/leonelthb/descanso-bygi-e-commerce) es un fork del [repositorio original](https://github.com/Cain-Cabrera/descanso-bygi-e-commerce) y conserva el historial de contribuciones.
 
-**Tutor:** Sofia Raia.
+**Tutor:** Sofia Raia
+
 **Materia:** Trabajo Final Integrador  
+
 **Facultad:** UTN Facultad Regional San Nicolás
 
 ---
