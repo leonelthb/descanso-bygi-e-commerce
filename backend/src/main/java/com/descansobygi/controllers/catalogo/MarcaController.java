@@ -18,17 +18,17 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/catalogo/marca")
-@Tag(name = "categoria", description = "Gestión de las marcas")
+@Tag(name = "Marca", description = "Gestión de las marcas")
 public class MarcaController {
+
     @Autowired
     IMarcaService marcaService;
-
 
     @PostMapping({"", "/crear"})
     @Operation(summary = "Crear marca", description = "Agrega una nueva marca")
     @ApiResponses({
-            @ApiResponse(responseCode = "201", description = "Marca creada"),
-            @ApiResponse(responseCode = "400", description = "Datos inválidos")
+        @ApiResponse(responseCode = "201", description = "Marca creada"),
+        @ApiResponse(responseCode = "400", description = "Datos inválidos")
     })
     public ResponseEntity<MarcaResponseDTO> crearMarca(@Valid @RequestBody MarcaRequestDTO marcaRequestDTO) {
         MarcaResponseDTO respuesta = marcaService.crear(marcaRequestDTO);
@@ -38,8 +38,8 @@ public class MarcaController {
     @GetMapping("/{id}")
     @Operation(summary = "Obtener marca", description = "Obtiene una marca por su ID")
     @ApiResponses({
-            @ApiResponse(responseCode = "200", description = "Marca encontrada"),
-            @ApiResponse(responseCode = "404", description = "Marca no encontrada")
+        @ApiResponse(responseCode = "200", description = "Marca encontrada"),
+        @ApiResponse(responseCode = "404", description = "Marca no encontrada")
     })
     public ResponseEntity<MarcaResponseDTO> buscarMarcaPorId(@PathVariable("id") Long id) {
         MarcaResponseDTO respuesta = marcaService.obtenerPorId(id);
@@ -49,7 +49,7 @@ public class MarcaController {
     @GetMapping
     @Operation(summary = "Listar marcas", description = "Devuelve la lista de marcas")
     @ApiResponses({
-            @ApiResponse(responseCode = "200", description = "Marcas encontradas")
+        @ApiResponse(responseCode = "200", description = "Marcas encontradas")
     })
     public ResponseEntity<List<MarcaResponseDTO>> listarMarcas() {
         return ResponseEntity.ok(marcaService.listar());
@@ -58,12 +58,12 @@ public class MarcaController {
     @PatchMapping("/{id}")
     @Operation(summary = "Modificar marca", description = "Modifica parcialmente una marca por su ID")
     @ApiResponses({
-            @ApiResponse(responseCode = "200", description = "Marca modificada"),
-            @ApiResponse(responseCode = "400", description = "Datos inválidos"),
-            @ApiResponse(responseCode = "404", description = "Marca no encontrada")
+        @ApiResponse(responseCode = "200", description = "Marca modificada"),
+        @ApiResponse(responseCode = "400", description = "Datos inválidos"),
+        @ApiResponse(responseCode = "404", description = "Marca no encontrada")
     })
     public ResponseEntity<MarcaResponseDTO> modificarMarca(@PathVariable("id") Long id,
-                                                           @Valid @RequestBody MarcaEditDTO marcaEditDTO) {
+            @Valid @RequestBody MarcaEditDTO marcaEditDTO) {
         MarcaResponseDTO respuesta = marcaService.modificar(id, marcaEditDTO);
         return ResponseEntity.ok(respuesta);
     }
@@ -74,6 +74,5 @@ public class MarcaController {
         marcaService.eliminar(id);
         return ResponseEntity.noContent().build();
     }
-
 
 }

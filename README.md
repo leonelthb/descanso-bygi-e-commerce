@@ -377,8 +377,10 @@ $env:CORS_ALLOWED_ORIGINS="http://localhost:5173"
 
 | Nombre |
 |---|
-| Leonel Jesús Allabay |
+| Leonel Jesús Aballay |
 | Alex Nahuel Austin |
+
+**Exintegrante:** Caín Cabrera Bertolazzi participó como Product Owner y nexo con el cliente durante las primeras entregas, y aportó commits al repositorio original.
 
 El [repositorio de entrega](https://github.com/leonelthb/descanso-bygi-e-commerce) es un fork del [repositorio original](https://github.com/Cain-Cabrera/descanso-bygi-e-commerce) y conserva el historial de contribuciones.
 
