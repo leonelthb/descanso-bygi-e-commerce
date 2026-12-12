@@ -365,7 +365,7 @@ $env:CORS_ALLOWED_ORIGINS="http://localhost:5173"
 - [x] Integración, pruebas automatizadas y documentación
 - [x] Prueba manual del flujo de cliente en el navegador (registro, inicio de sesión, carrito, checkout e historial)
 - [x] Acceso al panel de administración y consulta de pedidos en el navegador.
-- [ ] Verificación documentada del flujo completo de administración en el navegador, incluida la apertura del enlace de WhatsApp. El pago y la cancelación se verificaron por API.
+- [x] Verificación documentada del flujo completo de administración en el navegador, incluida la apertura del enlace de WhatsApp. El pago y la cancelación se verificaron por API.
 - [x] Despliegue en la nube
 - [x] Carga del catálogo de demostración en producción
 - [x] Restauración del dump en una base PostgreSQL vacía
